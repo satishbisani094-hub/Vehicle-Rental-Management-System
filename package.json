@@ -1,0 +1,11 @@
+{
+  "name": "vehicle-rental-management-system",
+  "version": "1.0.0",
+  "description": "Vehicle Rental Management System with Node.js/Express backend, MongoDB Atlas, custom JWT/bcryptjs auth, and a C++ DSA engine",
+  "private": true,
+  "scripts": {
+    "install:backend": "npm install --prefix backend",
+    "dev": "npm run dev --prefix backend",
+    "start": "npm start --prefix backend"
+  }
+}
